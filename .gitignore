@@ -1,0 +1,52 @@
+*.DS_Store
+**/.DS_Store
+
+# Environment files
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+**/.env.*.local
+backend/.env
+backend/.env.local
+web/.env
+web/.env.local
+
+# Node / frontend
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.next/
+**/.next/
+coverage/
+**/coverage/
+*.tsbuildinfo
+**/*.tsbuildinfo
+
+# NestJS / TypeScript
+backend/dist/
+
+# Flutter
+.dart_tool/
+**/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+**/build/
+.idea/
+**/.idea/
+*.iml
+**/GeneratedPluginRegistrant.*
+**/Flutter/ephemeral/
+**/flutter/ephemeral/
+**/.symlinks/
+**/.plugin_symlinks/
+**/xcuserdata/
+**/local.properties
+
+# Apple tooling
+Pods/
+DerivedData/
